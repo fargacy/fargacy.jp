@@ -1,0 +1,1 @@
+# fargacy.jp
